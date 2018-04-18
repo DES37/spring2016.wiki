@@ -15,13 +15,13 @@ Student Community Center 2103
 
 ###### Instructor
 
-**Spencer Mathews** ([samathews@ucdavis.edu](mailto:samathews@ucdavis.edu))
+**Spencer Mathews**
 
 Office Hours: Thursdays noon-1pm in 250 Cruess + by appointment
 
 ###### TA
 
-**Charlie Yuanzheng Liu** ([yzhliu@ucdavis.edu](mailto:yzhliu@ucdavis.edu))
+**Charlie Yuanzheng Liu**
 
 Office Hours: Monday 4:30-6pm in 2306 Academic Surge
 
